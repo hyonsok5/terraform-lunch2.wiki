@@ -1,7 +1,7 @@
 - [Microsoft Azure Virtual Hackathon 2021](https://discover-ai-with-microsoft.agorize.com/en/challenges/msazurevirtualhack-2021/teams/2082/participations)
 - [Open Call Idea](https://github.com/hyonsok5/terraform-lunch2/blob/main/etc/Idea-AZ-Hackertone.pdf)
 - TO-DOs
-   - ProtoType finished by ~ 4.5
+   - ProtoType finished by ~ 5th, April
    - ML/AI How2 by record data
      - Ideation 
         - Food Recommendation? Prediction?
