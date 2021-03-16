@@ -1,1 +1,1 @@
-* All Document text, Commit message etc must be written in English
+* All Document text, Data, Commit message etc must be written in English
