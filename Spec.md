@@ -1,1 +1,41 @@
-xxx
+- [Microsoft Azure Virtual Hackathon 2021](https://discover-ai-with-microsoft.agorize.com/en/challenges/msazurevirtualhack-2021/teams/2082/participations)
+- Open Call Idea -> pdf
+- Sample App (lunch.hyonsok.io) <- 비밀번호 yid
+- TO-DOs
+   - ProtoType, ~ 4.5
+   - ML/AI How2 by record data
+     - Ideation 
+        - 음식 추천? 예측?
+           - 과거 데이터를 기초로 Healthy food 추천? (최근 3일은 Junk Food?)
+        - 신체 및 건강 이상 정보 입력 (고지혈증, 당뇨, 고혈압?, 나이, 키, 몸무게?)
+           - 개인정보 처리?
+        - 산보 추천? 예측? 
+           - Smart Watch Walking Data가 오면 자동으로 산보기록 등록?
+   - Tech 
+        - Azure ML
+        - Azure Databricks for insight? What Insight?
+        - Mobile App Push/Alert? 
+            - Javascript Scheduling?
+            - Service Bus?
+        - 공공정보포탈 연계?
+        - Smart Watch Health Data 연계?
+        - Kibana, PowerBI로 Insight Data Dashboard?
+        - App Src Connection String etc 암호화...
+        - Function App 보안 연결
+   - R&R
+      - 개발
+      - 인프라
+      - 데이터 분석 / Insight
+      - Pjt Mgmt.
+   - Options
+      - App Push / Alert 기능 제외?
+         - Web UI에서 모두 제공 ... Mobile은 입력 기능 편이성만 제공
+      - ML/AI 기능 제외?
+      - Smart Watch Device 연동 기능 제외?
+      - 공공데이터 포탈 연동 제외?
+   - Etc
+      - Image Logo 추가 (App Icon 포함?)
+      - 시연 동영상
+      - 설명 장표 (20장)
+      - <font color=red>GitHub Link (**Public**)</font>
+- Infra Diagram -> 
