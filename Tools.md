@@ -1,4 +1,5 @@
-1. Terraform Cloud
-1. GitHub
-1. Visual Studio Code
+1. Terraform Cloud (IaC)
+1. GitHub (WorkSpace)
+1. Visual Studio Code (IDE)
 1. DBeaver (PostgreSQL Utility)
+1. PostMan (API Test)
