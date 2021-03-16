@@ -1,5 +1,5 @@
 - [Microsoft Azure Virtual Hackathon 2021](https://discover-ai-with-microsoft.agorize.com/en/challenges/msazurevirtualhack-2021/teams/2082/participations)
-- Open Call Idea -> pdf
+- [Open Call Idea](https://github.com/hyonsok5/terraform-lunch2/blob/main/etc/Idea-AZ-Hackertone.pdf)
 - Sample App (lunch.hyonsok.io) <- 비밀번호 yid
 - TO-DOs
    - ProtoType, ~ 4.5
