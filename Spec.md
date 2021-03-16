@@ -38,4 +38,5 @@
       - 시연 동영상
       - 설명 장표 (20장)
       - <font color=red>GitHub Link (**Public**)</font>
-- Infra Diagram -> 
+- Infra Diagram 
+    ![Infra Diagram - Lunch2](https://github.com/hyonsok5/terraform-lunch2/blob/main/etc/infra-Diagram-Hackathon-Azure-2021-Asia.png)
